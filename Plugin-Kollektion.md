@@ -51,4 +51,8 @@ Bestanden: alle Motive im echten lokalen WordPress bei 1440×1100, 390×844 und 
 
 ![Lokale Testansicht der Plugin-Kollektion](https://raw.githubusercontent.com/MichaelGahnDESIGN/MGD-Share-WordPress/main/docs/plugin-katalog-vorschau.png)
 
-Aktuelles Release: https://github.com/MichaelGahnDESIGN/MGD-Share-WordPress/releases/tag/v0.1.4
+Aktuelles Release: https://github.com/MichaelGahnDESIGN/MGD-Share-WordPress/releases/tag/v0.1.5
+
+## Wartungsstand 0.1.5
+
+Version 0.1.5 aktualisiert die gepinnten GitHub-Actions der Prüf- und Release-Automation. Die Bedienung der Plugin-Kollektion und die Datenflüsse der Share-Funktion bleiben unverändert.
